@@ -17,7 +17,7 @@ const int MAX_SEATS = 50;
 // ------------------- Shared data ---------------------
 int totalSeats;
 int ticketsAvailable;
-int seatOwner[MAX_USERS];
+int seatOwner[MAX_SEATS];
 int totalSalesRecorded;
 
 // ------------------- Mutex Lock ----------------------
@@ -302,16 +302,4 @@ int main() {
     cin.get();
     return 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
